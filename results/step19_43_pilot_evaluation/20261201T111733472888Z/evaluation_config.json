@@ -1,0 +1,49 @@
+{
+  "definition": {
+    "scope": "Retrospective room-temperature pilot using the recorded capacity field",
+    "prediction_time": "end_of_discharge",
+    "baseline_first_cycle": 2,
+    "baseline_last_cycle": 6,
+    "threshold_fraction": 0.8,
+    "sensitivity_fractions": [
+      0.78,
+      0.82
+    ],
+    "confirmation_cycles": 5,
+    "isolated_rebound_window": 10,
+    "cohort": {
+      "B0005": {
+        "synchronized_group": "shared_time_grid",
+        "documented_cutoff_V": 2.7
+      },
+      "B0006": {
+        "synchronized_group": "shared_time_grid",
+        "documented_cutoff_V": 2.5
+      },
+      "B0007": {
+        "synchronized_group": "shared_time_grid",
+        "documented_cutoff_V": 2.2
+      },
+      "B0018": {
+        "synchronized_group": "distinct_time_grid",
+        "documented_cutoff_V": 2.5
+      }
+    },
+    "comparison_only": [
+      "B0054",
+      "B0055"
+    ]
+  },
+  "approval": {
+    "endpoint_rule": "five_consecutive_below",
+    "decision_reference": "User approval on 1 December 2026 for the four-battery retrospective pilot only"
+  },
+  "evaluation": {
+    "random_seed": 42,
+    "primary_feature_set": "duration_voltage",
+    "feature_sensitivity_sets": [
+      "duration",
+      "duration_voltage_temperature"
+    ]
+  }
+}

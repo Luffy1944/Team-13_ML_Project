@@ -1,0 +1,17 @@
+Outer_Held_Battery,Model,Inner_Macro_MAE,Selected
+B0005,ridge,24.366912750548167,True
+B0005,random_forest,25.454167508978284,False
+B0005,extra_trees,25.949684489392965,False
+B0005,gradient_boosting,24.929035909977426,False
+B0006,ridge,13.25108199468533,True
+B0006,random_forest,14.950798437473333,False
+B0006,extra_trees,13.71612380315878,False
+B0006,gradient_boosting,16.063241669939806,False
+B0007,ridge,21.82127538176637,False
+B0007,random_forest,24.7585134194197,False
+B0007,extra_trees,21.441812011141007,True
+B0007,gradient_boosting,23.991601043350915,False
+B0018,ridge,28.106007845543758,False
+B0018,random_forest,28.86755994229786,False
+B0018,extra_trees,26.362398364259747,True
+B0018,gradient_boosting,29.829831654393715,False
